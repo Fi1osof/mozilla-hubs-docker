@@ -1,3 +1,5 @@
+
+
 # Attension! Work in progress. Not for production
 
 ## Requirements specified versions
@@ -75,7 +77,7 @@ Visit https://hubs.local:4000 and accept self-signet certificate and close this 
 ```bash
 docker-compose up -d --build dialog
 ```
-Visit https://dialog:4443 and accept self-signet certificate and close this window.
+Visit https://dialog.local:4443 and accept self-signet certificate and close this window.
 
 
 ## Hubs
